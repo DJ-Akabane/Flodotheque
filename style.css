@@ -13,3 +13,7 @@
 
 /* Catalogue mondial */
 .catalog-filters input{min-width:0;flex:1;background:var(--panel);border:1px solid var(--line);border-radius:8px;color:var(--text);padding:10px 12px}.catalog-pages{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap}.catalog-pages span{color:var(--muted)}@media(max-width:760px){nav{grid-template-columns:repeat(4,minmax(0,1fr))}.catalog-filters input{flex:1 1 100%;width:100%}.catalog-filters .button{flex:1}}
+
+/* Navigation mobile : deux rangées visibles et espace sous le contenu. */
+.mobile-nav-only{display:none}.catalog-card{min-width:0;display:flex;flex-direction:column;gap:7px}.catalog-card .movie{flex:1}.catalog-quick-add{width:100%;margin-top:auto;white-space:normal;line-height:1.15;padding:8px 4px;min-height:36px}
+@media(max-width:760px){.sidebar{height:auto;max-height:none;overflow:visible;padding:6px 8px calc(7px + env(safe-area-inset-bottom,0px));}.sidebar nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:minmax(47px,auto);gap:3px}.sidebar nav .nav{font-size:.72rem;line-height:1.1;min-height:47px;padding:4px 2px;white-space:normal;text-align:center;gap:4px;overflow:visible}.sidebar nav .mobile-nav-only{display:flex}.sidebar nav .nav span{font-size:1.15rem;line-height:1.1}.shell main{padding-bottom:calc(132px + env(safe-area-inset-bottom,0px))}.catalog-quick-add{font-size:.72rem}}
